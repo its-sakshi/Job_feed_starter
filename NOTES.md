@@ -1,0 +1,8 @@
+- Fixed city alias lookup to be case-insensitive and whitespace-safe.
+- Fixed experience parsing to use the lowest number in a range (not the last).
+- Fixed duplicate detection to normalize company/title/city casing and strip URL tracking parameters.
+- Fresher detection now safely handles missing or non-string experience values.
+- Added `search()` with city, title substring, and fresher-only filters; results sort newest first.
+- Added a dependency-free WSGI `GET /jobs` JSON endpoint; `city`, `q`, and `fresher_only` are supported.
+- Kept the supplied tests unchanged; no original job data was discarded.
+- Did not add a third-party web framework because package installation/network access was unavailable.
